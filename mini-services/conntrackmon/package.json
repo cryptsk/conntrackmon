@@ -1,0 +1,16 @@
+{
+  "name": "conntrackmon",
+  "version": "1.0.0",
+  "description": "CRYPTSK ConnTrack Monitor - Connection Tracking Table Monitor for Linux",
+  "author": "CRYPTSK Pvt Ltd",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/cryptsk/conntrackmon"
+  },
+  "homepage": "https://cryptsk.com",
+  "scripts": {
+    "dev": "cd /home/z/my-project/mini-services/conntrackmon && python -m uvicorn api.main:app --host 127.0.0.1 --port 3030 --reload",
+    "start": "cd /home/z/my-project/mini-services/conntrackmon && python -m uvicorn api.main:app --host 127.0.0.1 --port 3030"
+  }
+}

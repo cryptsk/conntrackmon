@@ -1,0 +1,10 @@
+# CRYPTSK ConnTrack Monitor - Python Requirements
+# Backend API & CLI Tool
+
+# FastAPI framework
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# Already available in system:
+# - Python 3.11+
+# - Standard library modules (asyncio, json, etc.)
